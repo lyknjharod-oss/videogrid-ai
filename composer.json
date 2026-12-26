@@ -1,0 +1,24 @@
+{
+  "name": "lyknjharod-oss/videogrid-ai",
+  "description": "Video target-bitrate calculator, container preset validator, and upfront multi-model AI video credit estimator.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://videogrid-ai.com/",
+  "support": {
+    "docs": "https://videogrid-ai.com/text-to-video"
+  },
+  "authors": [
+    {
+      "name": "Lyknj Harod",
+      "homepage": "https://videogrid-ai.com/"
+    }
+  ],
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "VideogridAi\\": "src/"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+[package]
+name = "videogrid_ai"
+version = "0.1.0"
+edition = "2021"
+description = "Video target-bitrate calculator, container preset validator, and upfront multi-model AI video credit estimator."
+license = "MIT"
+homepage = "https://videogrid-ai.com/"
+documentation = "https://videogrid-ai.com/text-to-video"
+repository = "https://github.com/lyknjharod-oss/videogrid-ai"
+readme = "README.md"
+
+[dependencies]
